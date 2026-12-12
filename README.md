@@ -1,3 +1,5 @@
+## WARNING: Experimental port of PlayOnTV
+
 # Bento Launcher for Kodi (Script + Matching Skin) — v0.1.0
 
 **Bento Launcher** turns Kodi into a modern, tile-based 10-foot TV dashboard (**Bento Grid**) designed for comfortable couch navigation with a **TV remote (HDMI-CEC or IR)**, **gamepad**, or **keyboard**.
